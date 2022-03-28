@@ -12,6 +12,10 @@ Texture lerp with normal
 
 ![image](https://user-images.githubusercontent.com/31730144/160359953-aa4440e2-1138-451c-b737-44066ac1a435.png)
 
+Optimized 
+
+![image](https://user-images.githubusercontent.com/31730144/160368328-1e7de06d-c866-4575-92cf-fdb9c0fc15a6.png)
+
 ## Animation
 
 Scrolling
@@ -29,4 +33,7 @@ Sprite flipbook node
 Sprite custom flipbook 
 
 ![image](https://user-images.githubusercontent.com/31730144/160355665-f4d49d05-6d88-47a8-9d72-92e8e3b2a639.png)
+
+![image](https://user-images.githubusercontent.com/31730144/160370603-c4eb3481-4b48-4d60-a767-0db399a8b00e.png)
+
 
