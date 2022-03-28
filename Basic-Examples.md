@@ -8,6 +8,10 @@ Bump map
 
 ![image](https://user-images.githubusercontent.com/31730144/160346988-fefd5edc-965f-4724-90ba-750dee9b54ca.png)
 
+More expensive bump
+
+![image](https://user-images.githubusercontent.com/31730144/160387279-64bf92da-0743-4fca-b17c-7c958fc0d934.png)
+
 Texture lerp with normal
 
 ![image](https://user-images.githubusercontent.com/31730144/160359953-aa4440e2-1138-451c-b737-44066ac1a435.png)
