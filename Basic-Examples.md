@@ -1,5 +1,3 @@
-# Basic Examples
-
 ## Textures
 
 All texture maps 
