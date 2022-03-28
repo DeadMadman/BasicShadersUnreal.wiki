@@ -40,4 +40,7 @@ Sprite custom flipbook
 
 ![image](https://user-images.githubusercontent.com/31730144/160370603-c4eb3481-4b48-4d60-a767-0db399a8b00e.png)
 
+## Effects
+
+![image](https://user-images.githubusercontent.com/31730144/160390701-19531e18-bd61-4367-ac36-c9f316cfd336.png)
 
